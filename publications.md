@@ -10,6 +10,8 @@ wp_parent: 0
 
 [Orcid ID](https://orcid.org/0000-0001-8862-718X)
 
+[OpenAlex profile](https://openalex.org/A5010240307)
+
 [(supervised postdoc, phd, master student)]{.underline}
 
 #### **2026**
