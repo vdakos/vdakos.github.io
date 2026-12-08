@@ -14,6 +14,8 @@ wp_parent: 0
 
 #### **2026**
 
+Shayegh S, Proverbio D, Alibakhshi S, **Dakos V**, Diekert F, Heyen D, Nesje F, Richter A, Schreuder MJ, Weinans E (2026). Improving the utility of early warning signals for effective decision-making. *npj Environmental Social Sciences* 1, 24. [doi:10.1038/s44432-026-00027-z](https://doi.org/10.1038/s44432-026-00027-z)
+
 [Le Vilain A]{.underline}, Thébault E, **Dakos V** (2026). Temporal lags in the dynamics of carbon storage following the collapse of seagrass ecosystems depend on type of stressor. *Ecosystems* 29(6), 96. [doi.org/10.1007/s10021-026-01114-7](https://doi.org/10.1007/s10021-026-01114-7)
 
 Sguotti C, Blenckner T, Fortibuoni T, Hidalgo M, Möllmann C, Airoldi L, de Battisti D, Bertotto D, Cecapolli E, Comandini P, **Dakos V**, Flensborg LC, Knight CJ, Kriegl M, Libralato S, Munari M, Nogues Q, [Pélissié M]{.underline}, Puerta P, Albo Puigserver M, Riedel J, Stocco A, Tzanatos E, Verde C, García-de-Vinuesa A, Zampieri C, Barausse A (2026). A three-step pathway for integrating resilience into marine policy and management. *Earth System Governance* 30, 100367. [doi:10.1016/j.esg.2026.100367](https://doi.org/10.1016/j.esg.2026.100367)
