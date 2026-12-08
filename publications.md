@@ -16,6 +16,8 @@ wp_parent: 0
 
 #### **2026**
 
+[Rigal S]{.underline}, Devictor V, **Dakos V** (2026). Tracking changes in birds' interaction milieu. *Peer Community Journal* 6, e51. [doi:10.24072/pcjournal.730](https://doi.org/10.24072/pcjournal.730)
+
 Shayegh S, Proverbio D, Alibakhshi S, **Dakos V**, Diekert F, Heyen D, Nesje F, Richter A, Schreuder MJ, Weinans E (2026). Improving the utility of early warning signals for effective decision-making. *npj Environmental Social Sciences* 1, 24. [doi:10.1038/s44432-026-00027-z](https://doi.org/10.1038/s44432-026-00027-z)
 
 [Le Vilain A]{.underline}, Thébault E, **Dakos V** (2026). Temporal lags in the dynamics of carbon storage following the collapse of seagrass ecosystems depend on type of stressor. *Ecosystems* 29(6), 96. [doi.org/10.1007/s10021-026-01114-7](https://doi.org/10.1007/s10021-026-01114-7)
